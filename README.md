@@ -13,7 +13,7 @@ Public website of the RechevLab Android app by [RabieMan Labs](https://rabieman.
 | Terms of use (he / ar / en) | https://rabieman.github.io/rechevlab-site/terms.html |
 | Third-party notices | https://rabieman.github.io/rechevlab-site/licenses.html (linked only from the end of the terms) |
 
-The privacy policy and terms can be opened in a single language with `?lang=he`, `?lang=ar` or `?lang=en`. The privacy policy URL is the one registered in Google Play.
+The privacy policy and terms can be opened in a single language with `?lang=he`, `?lang=ar` or `?lang=en`. The privacy policy URL is the one registered in Google Play and App Store Connect. Since 1.12.2026 the policy names no platform ("the RechevLab app"), because the same text is shown inside the iPhone app; the in-app copy (`rechevlab-app/www/privacy.html`) changed the same day.
 
 ## Content
 
