@@ -18,7 +18,7 @@ The privacy policy and terms can be opened in a single language with `?lang=he`,
 ## Content
 
 - Language switcher (עברית · العربية · English) at the top, in the app's colour, like the studio home page: one language at a time, remembered with the same `rl_lang` key as rabieman.github.io; `?lang=he|ar|en` or `#ar` / `#en` open a language directly, and the footer's legal links carry the chosen language.
-- Promo video (YouTube `1lW4trNxEYA`) under the hero in every language: click-to-load `youtube-nocookie` embed with a local poster `img/promo-poster.jpg`, so the page does not contact YouTube until the visitor clicks.
+- Promo video (YouTube `gUQXgRYEiNQ`, the "soon" version uploaded 2.12.2026 – ending "בקרוב ב-App Store וב-Google Play") under the hero in every language: click-to-load `youtube-nocookie` embed with a local poster `img/promo-poster.jpg`, so the page does not contact YouTube until the visitor clicks.
 - Features, the same 6-screenshot grid in every language, and a mention of loading your own GLB model in the 3D workshop.
 - Contact: rabieman.labs+rechevlab@gmail.com
 - RabieMan Labs logo in the footer, privacy and terms.
