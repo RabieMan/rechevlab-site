@@ -21,7 +21,7 @@
 <meta name="description" content="RechevLab: בדיקת רכב לפי מספר רישוי או שלדה, ריקולים, מחירון, תו נכה, דוח PDF ומוסך תלת-ממד. Plate and VIN lookup, recalls, list prices, disability tag, PDF report and a 3D car guide.">
 <link rel="icon" href="img/icon.png">
 <style>
-.vid{position:relative;max-width:860px;margin:6px auto 22px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000 center/cover no-repeat;cursor:pointer;box-shadow:0 20px 60px rgba(0,0,0,.5)}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.vid .pl{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(255,176,46,.25);border:0;cursor:pointer}.vid .pl:after{content:"";border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #1a1204;margin-left:6px}.vid small{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#fff;font-size:14px;text-shadow:0 2px 8px #000}
+.vid{position:relative;max-width:860px;margin:6px auto 22px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000 center/cover no-repeat;cursor:pointer;box-shadow:0 20px 60px rgba(0,0,0,.5)}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.vid .pl{position:absolute;top:0;bottom:0;left:calc(26% - 42px);margin:auto 0;width:84px;height:84px;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(255,176,46,.25);border:0;cursor:pointer}.vid .pl:after{content:"";border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #1a1204;margin-left:6px}.vid small{position:absolute;bottom:12px;left:0;width:52%;text-align:center;color:#fff;font-size:14px;text-shadow:0 2px 8px #000}
 :root{--bg:#0a0c0f;--card:#11161d;--line:#232c37;--tx:#e7edf3;--mut:#8b96a3;--acc:#ffb02e}
 *{box-sizing:border-box}body{margin:0;font-family:Heebo,"Segoe UI",system-ui,sans-serif;background:radial-gradient(1200px 600px at 50% -10%,#1a2230 0,var(--bg) 60%);color:var(--tx);line-height:1.6}
 .wrap{max-width:1040px;margin:0 auto;padding:28px 18px 60px}
@@ -56,7 +56,7 @@ html[lang="he"] [data-l]:not([data-l="he"]),html[lang="en"] [data-l]:not([data-l
  <div class="badge">בקרוב ב-<bdi dir="ltr">Google Play</bdi> וב-<bdi dir="ltr">App Store</bdi></div>
 </div>
 
-<div class="vid" data-yt="gUQXgRYEiNQ" style="background-image:url(img/promo-poster.jpg?v=2)" role="button" tabindex="0" aria-label="צפו בסרטון רכב לאב"><button class="pl" aria-label="Play"></button><small>צפו בסרטון · 36 שניות · נטען מ-YouTube בלחיצה</small></div>
+<div class="vid" data-yt="gUQXgRYEiNQ" style="background-image:url(img/promo-poster.jpg?v=3)" role="button" tabindex="0" aria-label="צפו בסרטון רכב לאב"><button class="pl" aria-label="Play"></button><small>צפו בסרטון · 36 שניות · נטען מ-YouTube בלחיצה</small></div>
 
 <div class="shots">
  <img src="img/01-home-he.jpg" alt="מסך הבית"><img src="img/02-plate-report-he.jpg" alt="דוח לפי מספר רישוי"><img src="img/06-reminders-he.jpg" alt="תזכורת לחידוש רישיון"><img src="img/03-pre-purchase-he.jpg" alt="בדיקה לפני קנייה"><img src="img/10-tag-he.jpg" alt="בדיקת תו נכה">
@@ -83,7 +83,7 @@ html[lang="he"] [data-l]:not([data-l="he"]),html[lang="en"] [data-l]:not([data-l
  <div class="badge">قريبًا على <bdi dir="ltr">Google Play</bdi> و<bdi dir="ltr">App Store</bdi></div>
 </div>
 
-<div class="vid" data-yt="gUQXgRYEiNQ" style="background-image:url(img/promo-poster.jpg?v=2)" role="button" tabindex="0" aria-label="شاهد الفيديو – RechevLab"><button class="pl" aria-label="Play"></button><small>شاهد الفيديو · 36 ثانية · يُحمَّل من YouTube عند الضغط</small></div>
+<div class="vid" data-yt="gUQXgRYEiNQ" style="background-image:url(img/promo-poster.jpg?v=3)" role="button" tabindex="0" aria-label="شاهد الفيديو – RechevLab"><button class="pl" aria-label="Play"></button><small>شاهد الفيديو · 36 ثانية · يُحمَّل من YouTube عند الضغط</small></div>
  <div class="shots"><img src="img/01-home-ar.jpg" alt="الشاشة الرئيسية"><img src="img/02-plate-report-ar.jpg" alt="تقرير حسب رقم الترخيص"><img src="img/06-reminders-ar.jpg" alt="تذكير بتجديد الترخيص"><img src="img/03-pre-purchase-ar.jpg" alt="فحص قبل الشراء"><img src="img/10-tag-ar.jpg" alt="فحص شارة الإعاقة"><img src="img/07-exploded-ar.jpg" alt="وضع التفكيك"></div>
  <div class="grid">
   <div class="f"><span>🔎</span><b>فحص حسب رقم الترخيص</b><p>بالكتابة أو بالمسح بالكاميرا: الحالة، الفحص السنوي وسريان الترخيص، الكيلومترات، تاريخ الملكية، التغييرات، الاستدعاءات المفتوحة، سعر القائمة للسيارة الجديدة، خطّاف السحب، قدرة السحب والتجهيزات.</p></div>
@@ -105,7 +105,7 @@ html[lang="he"] [data-l]:not([data-l="he"]),html[lang="en"] [data-l]:not([data-l
  <div class="badge">Coming soon on Google Play and the App Store</div>
 </div>
 
-<div class="vid" data-yt="gUQXgRYEiNQ" style="background-image:url(img/promo-poster.jpg?v=2)" role="button" tabindex="0" aria-label="Watch the video – RechevLab"><button class="pl" aria-label="Play"></button><small>Watch the video · 36 seconds · loads from YouTube on click</small></div>
+<div class="vid" data-yt="gUQXgRYEiNQ" style="background-image:url(img/promo-poster.jpg?v=3)" role="button" tabindex="0" aria-label="Watch the video – RechevLab"><button class="pl" aria-label="Play"></button><small>Watch the video · 36 seconds · loads from YouTube on click</small></div>
  <div class="shots"><img src="img/01-home-en.jpg" alt="Home"><img src="img/02-plate-report-en.jpg" alt="Plate report"><img src="img/06-reminders-en.jpg" alt="Licence renewal reminder"><img src="img/03-pre-purchase-en.jpg" alt="Pre-purchase check"><img src="img/10-tag-en.jpg" alt="Disability tag check"><img src="img/07-exploded-en.jpg" alt="Exploded view"></div>
  <div class="grid">
   <div class="f"><span>🔎</span><b>Plate lookup</b><p>Typed or scanned with the camera: status, test and licence validity, mileage, ownership history, recorded changes, open recalls, list price when new, tow hook, towing capacity and equipment.</p></div>
