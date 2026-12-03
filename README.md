@@ -26,7 +26,7 @@ The privacy policy and terms can be opened in a single language with `?lang=he`,
 
 ## Status
 
-The app is in Google Play closed testing. Testers join at https://play.google.com/apps/testing/com.rabieman.autopedia. The landing page and the share image (`img/og.jpg`) say "בקרוב ב-Google Play וב-App Store" (both stores approved, joint launch pending). When the app goes public: official Google Play and App Store badges instead of the "coming soon" line, and a new share image.
+The app is in Google Play closed testing. Testers join at https://play.google.com/apps/testing/com.rabieman.autopedia. From 3.12.2026 the landing page shows the official App Store and Google Play badges greyed out (not clickable) with "בקרוב" under each, in all three languages; the share image (`img/og.jpg`) still says "בקרוב ב-Google Play וב-App Store" (both stores approved, joint launch pending). When the app goes public: each badge becomes active with its store link (per-language App Store links `?l=he/ar/en`), and a new share image.
 
 ## Images
 
