@@ -2,7 +2,7 @@
 
 **RechevLab by RabieMan Labs — Interactive 3D Automotive Encyclopedia & Diagnostics**
 
-Public website of the RechevLab Android app by [RabieMan Labs](https://rabieman.github.io/), served by GitHub Pages.
+Public website of the RechevLab Android app by [RabieMan Labs](https://rabiemanlabs.com/), served by GitHub Pages.
 
 ## Pages
 
@@ -20,7 +20,7 @@ The privacy policy and terms can be opened in a single language with `?lang=he`,
 - Language switcher (עברית · العربية · English) at the top, in the app's colour, like the studio home page: one language at a time, remembered with the same `rl_lang` key as rabieman.github.io; `?lang=he|ar|en` or `#ar` / `#en` open a language directly, and the footer's legal links carry the chosen language.
 - Promo video (YouTube `gUQXgRYEiNQ`, the "soon" version uploaded 2.12.2026 – ending "בקרוב ב-App Store וב-Google Play") under the hero in every language: click-to-load `youtube-nocookie` embed with a local poster `img/promo-poster.jpg` (= the launch YouTube thumbnail with both store badges, `rechevlab-app/store/promo/youtube-thumbnail-launch.jpg`), so the page does not contact YouTube until the visitor clicks.
 - Features, the same 6-screenshot grid in every language, and a mention of loading your own GLB model in the 3D workshop.
-- Contact: rabieman.labs+rechevlab@gmail.com
+- Contact: rechevlab@rabiemanlabs.com
 - RabieMan Labs logo in the footer, privacy and terms.
 - Share preview: Open Graph and Twitter tags on every page, with `img/og.jpg` (1200×630, Hebrew). After changing it, bump `?v=` in the tags and re-scrape in the Facebook Sharing Debugger.
 
