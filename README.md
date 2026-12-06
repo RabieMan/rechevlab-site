@@ -30,4 +30,4 @@ The app is in Google Play closed testing. Testers join at https://play.google.co
 
 ## Images
 
-`img/` holds the screenshots – the same six in every language (`01-home`, `02-plate-report`, `03-pre-purchase`, `06-reminders`, `07-exploded`, `10-tag`, each `-he` / `-ar` / `-en`; Arabic and English are cut from the store screenshots), the app icon, the RabieMan Labs logo and the share image. Screenshots use demo data.
+`img/` holds the screenshots – the same six in every language (`01-home`, `02-plate-report`, `03-pre-purchase`, `06-reminders`, `07-exploded`, `10-tag`, each `-he` / `-ar` / `-en`; Arabic and English are cut from the store screenshots), the app icon (also the browser-tab icon of every page: landing, privacy, terms, licenses), the RabieMan Labs logo and the share image. Screenshots use demo data.
