@@ -26,7 +26,7 @@ The privacy policy and terms can be opened in a single language with `?lang=he`,
 
 ## Status
 
-The app is live on the App Store in Israel since 7.12.2026 (1.1.0, https://apps.apple.com/il/app/id6839630559); Google Play 1.1.0 is in production review. The landing page shows the official App Store badge as an active link (per language `?l=he/ar/en`) and the Google Play badge greyed out with "בקרוב" under it; the page descriptions say "זמינה ב-App Store, ובקרוב ב-Google Play". The share image (`img/og.jpg`) still says "בקרוב ב-Google Play וב-App Store". When Google Play goes public: the Play badge becomes an active link (`?id=com.rabieman.rechevlab&hl=iw/ar/en`), the descriptions name both stores, and a new share image.
+The app is live in both stores in Israel: App Store since 7.12.2026 (1.1.0, https://apps.apple.com/il/app/id6839630559) and Google Play since 10.12.2026 (https://play.google.com/store/apps/details?id=com.rabieman.rechevlab). The landing page shows both official badges as active links per language (App Store `?l=he/ar/en`, Google Play `&hl=iw/ar/en`); the page descriptions say "זמינה ב-Google Play וב-App Store", and the share image (`img/og.jpg?v=4`) says the same.
 
 ## Images
 
