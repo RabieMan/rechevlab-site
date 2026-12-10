@@ -15,6 +15,8 @@ Public website of the RechevLab Android app by [RabieMan Labs](https://rabiemanl
 
 The privacy policy and terms can be opened in a single language with `?lang=he`, `?lang=ar` or `?lang=en`. The privacy policy URL is the one registered in Google Play and App Store Connect. Since 1.12.2026 the policy names no platform ("the RechevLab app"), because the same text is shown inside the iPhone app; the in-app copy (`rechevlab-app/www/privacy.html`) changed the same day.
 
+Since 10.12.2026 the policy also says (in "Camera", all three languages) that Google ML Kit sends technical diagnostic data during plate scanning – matching the store declarations (Play Data safety: analytics + device ID, collected, not shared; App Store: Diagnostics). The in-app copy follows in 1.1.1.
+
 ## Content
 
 - Language switcher (עברית · العربية · English) at the top, in the app's colour, like the studio home page: one language at a time, remembered with the same `rl_lang` key as the studio site (per domain); `?lang=he|ar|en` or `#ar` / `#en` open a language directly, and the footer's legal links carry the chosen language.
