@@ -31,3 +31,5 @@ The app is live in both stores in Israel: App Store since 7.12.2026 (1.1.0, http
 ## Images
 
 `img/` holds the screenshots – the same six in every language (`01-home`, `02-plate-report`, `03-pre-purchase`, `06-reminders`, `07-exploded`, `10-tag`, each `-he` / `-ar` / `-en`; Arabic and English are cut from the store screenshots), the app icon (also the browser-tab icon of every page: landing, privacy, terms, licenses), the RabieMan Labs logo and the share image. Screenshots use demo data.
+
+The "recent searches" row in `06-reminders-*` shows clearly invented plate numbers (11-222-33, 123-45-678) since 10.12.2026, the same as the store screenshots; no real car number appears on the site.
