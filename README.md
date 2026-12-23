@@ -17,6 +17,8 @@ The privacy policy and terms can be opened in a single language with `?lang=he`,
 
 Since 10.12.2026 the policy also says (in "Camera", all three languages) that Google ML Kit sends technical diagnostic data during plate scanning – matching the store declarations (Play Data safety: analytics + device ID, collected, not shared; App Store: Diagnostics). The in-app copy follows in 1.1.1.
 
+Since 23.12.2026 the policy also says that the cars saved in "My cars" are checked at data.gov.il automatically when the app is opened, and the "My cars" card says that new-recall alerts come when the app is opened. The copy inside the app follows in its next version.
+
 ## Content
 
 - Language switcher (עברית · العربية · English) at the top, in the app's colour, like the studio home page: one language at a time, remembered with the same `rl_lang` key as the studio site (per domain); `?lang=he|ar|en` or `#ar` / `#en` open a language directly, and the footer's legal links carry the chosen language.
