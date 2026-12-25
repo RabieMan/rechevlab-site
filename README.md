@@ -19,6 +19,8 @@ Since 10.12.2026 the policy also says (in "Camera", all three languages) that Go
 
 Since 23.12.2026 the policy also says that the cars saved in "My cars" are checked at data.gov.il automatically when the app is opened, and the "My cars" card says that new-recall alerts come when the app is opened. The copy inside the app follows in its next version.
 
+`robots.txt` (26.12.2026) points search engines to the brand sitemap at https://rabiemanlabs.com/sitemap.xml, where this site is listed; the landing page carries a `canonical` link to its own address.
+
 ## Content
 
 - Language switcher (עברית · العربية · English) at the top, in the app's colour, like the studio home page: one language at a time, remembered with the same `rl_lang` key as the studio site (per domain); `?lang=he|ar|en` or `#ar` / `#en` open a language directly, and the footer's legal links carry the chosen language.
